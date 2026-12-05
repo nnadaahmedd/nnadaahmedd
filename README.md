@@ -16,10 +16,12 @@
 - Learning SQL and database fundamentals.
 - Exploring Artificial Intelligence.
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,github" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 </p>🌐 Connect with Me
 
 <p align="left">
@@ -29,14 +31,14 @@
   <a href="https://github.com/nnadaahmedd">
     <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
-</p>📊 GitHub Statistics
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nnadaahmedd&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nnadaahmedd&theme=transparent&hide_border=true" />
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nnadaahmedd&layout=compact&theme=transparent&hide_border=true" />
-</p>---
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nnadaahmedd&theme=github-dark-blue&hide_border=true" height="165" />
+</p>
+
+---
 
 <p align="center">
   <i>Learning, building, and growing one step at a time. ✨</i>
